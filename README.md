@@ -2,7 +2,7 @@
 
 
 
-\*\*Version 1.0 | Windows Desktop Assistant\*\*
+\*\*Version 1.0.1 | Windows Desktop Assistant\*\*
 
 
 
@@ -358,3 +358,14 @@ Python | Artificial Intelligence | Cybersecurity | Windows Automation
 
 SHIVA AI is an independent personal AI assistant project built for learning, productivity, and responsible computer automation.
 
+
+
+## Changelog
+
+### Version 1.0.1
+
+- Fixed Hindi YouTube voice command recognition.
+- Added additional Hindi and Hinglish YouTube aliases.
+- Passed all six browser command matching tests.
+- Passed all four live Hindi voice tests.
+- Updated dashboard version to 1.0.1.

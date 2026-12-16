@@ -419,7 +419,7 @@ class ShivaAI(QMainWindow):
         command_layout.addWidget(self.mic_button)
         command_layout.addWidget(self.send_button)
         layout.addLayout(command_layout)
-        footer = QLabel("SHIVA AI v1.0 | HYBRID AI DASHBOARD")
+        footer = QLabel("SHIVA AI v1.0.1 | HYBRID AI DASHBOARD")
         footer.setStyleSheet("color: #22d3ee;")
         layout.addWidget(footer)
 

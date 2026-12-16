@@ -169,3 +169,15 @@ def browser_command(question):
 
     return original_browser_command(command)
 
+
+
+# Hindi YouTube Voice Fix
+
+WEBSITE_ALIASES.update({
+    "\u092f\u0942\u091f\u0941\u092c": "youtube",
+    "\u092f\u0942\u091f\u0942\u092c": "youtube",
+    "\u092f\u0941\u091f\u0941\u092c": "youtube",
+    "\u092f\u0942 \u091f\u0942\u092c": "youtube",
+    "\u092f\u0942\u091f\u094d\u092f\u0941\u092c": "youtube",
+    "you tube": "youtube",
+})
