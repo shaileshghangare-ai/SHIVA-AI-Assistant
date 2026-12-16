@@ -1,0 +1,63 @@
+# API Keys and Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python Environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Private Data
+logs/
+screenshots/
+workspace/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Backup Files
+*backup*.py
+*backup*.txt
+
+# AI Models
+models/
+
+# Build Files
+build/
+dist/
+*.spec
+
+# Temporary Files
+*.tmp
+*.log
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Additional Backup Files
+main_before_*.py
+
+# Voice Test Files
+*.mp3
+*.wav
+
+# Model Archives
+vosk-model.zip
+
+# Executable Files
+*.exe
+
+# Additional Database Files
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Private Project Screenshots
+docs/images/
